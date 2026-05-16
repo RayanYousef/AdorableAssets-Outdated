@@ -19,13 +19,18 @@ No required dependencies
 
 ## Installation
 
-Add this package to your Unity project as a Git-based package:
+This package lives inside the [AdorableAssets](https://github.com/RayanYousef/AdorableAssets) collection. Install it via Unity Package Manager using the `?path=` subfolder URL:
 
-```bash
-https://github.com/RayanYousef/MVVM-Unity.git
+```
+https://github.com/RayanYousef/AdorableAssets.git?path=Assets/AdorableAssets/MVVM-Unity
 ```
 
 Open Unity and go to **Window > Package Manager**, select **+ > Add package from git URL…**, and paste the link above.
+
+To pin a specific version, append `#mvvm/v0.0.2` (or any released tag).
+
+### Importing the sample
+After install, expand the package in Package Manager and click **Samples > MVVM-Unity Example > Import**.
 
 
 ## Usage Guide
