@@ -26,7 +26,7 @@ Each package's own README has its full usage guide.
 ## Repository layout
 
 ```
-MyAssets/                       <-- this Unity project (the monorepo)
+AdorableAssets/                       <-- this Unity project (the monorepo)
 ├── Assets/
 │   └── AdorableAssets/
 │       └── MVVM-Unity/         <-- one UPM package per subfolder
@@ -50,7 +50,7 @@ This lets consumers pin specific versions per package via the `#tag` suffix on t
 
 ## Development
 
-Open `MyAssets/` in Unity (2021.3 or newer). Edit any package in place under `Assets/AdorableAssets/`. To experience a package the way a consumer would, install it into a separate test project using its install URL.
+Open the project folder in Unity (2021.3 or newer). Edit any package in place under `Assets/AdorableAssets/`. To experience a package the way a consumer would, install it into a separate test project using its install URL.
 
 ## License
 
