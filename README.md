@@ -1,5 +1,7 @@
 <h1 align="center">AdorableAssets</h1>
 
+> **⚠️ Deprecated and outdated.** This project has known bugs that are not fixed. Please do not use it.
+
 <p align="center">A growing collection of Unity systems and tools by <a href="https://github.com/RayanYousef">Rayan Yousef</a>.</p>
 
 ---
