@@ -1,4 +1,4 @@
-<h1 align="center">AdorableAssets</h1>
+<h1 align="center">[OUTDATED] AdorableAssets</h1>
 
 > **⚠️ Deprecated and outdated.** This project has known bugs that are not fixed. Please do not use it.
 
@@ -12,7 +12,7 @@ This repository is a Unity project that doubles as a monorepo for several indepe
 
 | Package | Description | Version | Install URL |
 |---------|-------------|---------|-------------|
-| [MVVM-Unity](Assets/AdorableAssets/MVVM-Unity/README.md) | Model-View-ViewModel framework with one-way data binding | 0.0.2 | `https://github.com/RayanYousef/AdorableAssets.git?path=Assets/AdorableAssets/MVVM-Unity` |
+| [MVVM-Unity](Assets/AdorableAssets/MVVM-Unity/README.md) | Model-View-ViewModel framework with one-way data binding | 0.0.2 | `https://github.com/RayanYousef/AdorableAssets-Outdated.git?path=Assets/AdorableAssets/MVVM-Unity` |
 
 ## Installing a package
 
